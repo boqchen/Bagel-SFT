@@ -1,0 +1,4 @@
+opencv_python
+gradio
+bitsandbytes
+xlsxwriter
